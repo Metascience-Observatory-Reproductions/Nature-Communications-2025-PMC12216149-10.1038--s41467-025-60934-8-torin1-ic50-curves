@@ -1,0 +1,4 @@
+figure,series,source_data_panel,plotted_dots,plotted_x_range,plotted_y_range,file_points,file_x_range,file_y_range,file_points_in_plotted_x_range,file_points_with_dot_within_tol,reproduced_std_dev_rows_with_dot,plotted_dots_without_file_point,tolerance
+S2a,MEC1,SFig 2a,12,-5.00 to 1.23,7.6 to 100.0,12,-4.00 to 2.00,0.0 to 100.0,10,0,0,12,"+-0.05 log uM, +-3.0 %"
+S3f,MEC1,SFig 2a,12,-4.99 to 1.29,6.5 to 99.9,12,-4.00 to 2.00,0.0 to 100.0,10,0,0,12,"+-0.05 log uM, +-3.0 %"
+S3f,hiPSC-epi,SFig 3f,11,-1.72 to 1.30,11.6 to 107.0,12,-4.00 to 2.00,2.2 to 100.0,5,1,1,10,"+-0.05 log uM, +-3.0 %"
